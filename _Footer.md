@@ -1,7 +1,7 @@
 [Modrinth]: https://modrinth.com/plugin/personal-phantoms
-[Polymart]: https://polymart.org/resource/####
+[Polymart]: https://polymart.org/resource/3597
 [Spigot]: https://spigotmc.org/resources/106381
-[BuiltByBit]: https://builtbybit.com/resources/#####
+[BuiltByBit]: https://builtbybit.com/resources/27430
 [Bukkit]: https://dev.bukkit.org/projects/personal-phantoms
 
 [discordImg]: https://img.shields.io/discord/674747332440358931.svg?logo=discord&label=Discord&colorB=7289DA
