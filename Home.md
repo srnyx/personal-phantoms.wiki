@@ -4,8 +4,3 @@
 
 This wiki will give you information about the **Personal Phantoms** plugin!  
 If you see something that should be changed, please [open an issue](https://github.com/srnyx/personal-phantoms/issues/new/choose)
-
-- **[[Home]]**
-- **[[Commands and Permissions]]**
-  - [[Commands|Commands and Permissions#commands]]
-  - [[Permissions|Commands and Permissions#permissions]]
