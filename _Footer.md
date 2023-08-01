@@ -16,6 +16,6 @@
 > © 2023 **[srnyx](https://srnyx.com)**  
 > Thank you for using my plugin
 >
-> **[Modrinth]** | **[Hangar]** | **[Spigot]** | **[Bukkit]**
+> **[Modrinth]** | **[Hangar]** | **[Spigot]** | **[Bukkit]** | **[GitHub]**
 > 
 > [![discordImg]][discord] [![issuesImg]][issues] [![starsImg]][stars]
