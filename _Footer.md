@@ -2,6 +2,7 @@
 [Hangar]: https://hangar.papermc.io/srnyx/PersonalPhantoms
 [Spigot]: https://spigotmc.org/resources/106381
 [Bukkit]: https://dev.bukkit.org/projects/personal-phantoms
+[GitHub]: https://github.com/srnyx/personal-phantoms/releases
 
 [discordImg]: https://img.shields.io/discord/674747332440358931.svg?logo=discord&label=Discord&colorB=7289DA
 [discord]: https://srnyx.com/discord
