@@ -1,12 +1,12 @@
 # Commands
 
-| Command                        | Description                                           | Related Permissions                     |
-|:-------------------------------|:------------------------------------------------------|:----------------------------------------|
-| `/nophantoms reload`           | Toggles phantoms for yourself or the specified player | `pp.reload`                             |
-| `/nophantoms get`              | Toggles phantoms for yourself or the specified player | `pp.nophantoms`                         |
-| `/nophantoms toggle [player]`  | Toggles phantoms for yourself or the specified player | `pp.nophantoms`, `pp.nophantoms.others` |
-| `/nophantoms enable [player]`  | Toggles phantoms for yourself or the specified player | `pp.nophantoms`, `pp.nophantoms.others` |
-| `/nophantoms disable [player]` | Toggles phantoms for yourself or the specified player | `pp.nophantoms`, `pp.nophantoms.others` |
+| Command                        | Description                                            | Related Permissions                     |
+|:-------------------------------|:-------------------------------------------------------|:----------------------------------------|
+| `/nophantoms reload`           | Reloads the plugin                                     | `pp.reload`                             |
+| `/nophantoms get [player]`     | Get the phantom status of yourself or another player   | `pp.nophantoms`, `pp.nophantoms.others` |
+| `/nophantoms toggle [player]`  | Toggles phantoms for yourself or another player        | `pp.nophantoms`, `pp.nophantoms.others` |
+| `/nophantoms enable [player]`  | Enables phantoms for yourself or the specified player  | `pp.nophantoms`, `pp.nophantoms.others` |
+| `/nophantoms disable [player]` | Disables phantoms for yourself or the specified player | `pp.nophantoms`, `pp.nophantoms.others` |
 
 # Permissions
 
